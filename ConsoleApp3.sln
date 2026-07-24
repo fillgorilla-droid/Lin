@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp3", "ConsoleApp3\ConsoleApp3.csproj", "{C0C4151E-49F1-4140-A87D-3B9FBA75CEFA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C0C4151E-49F1-4140-A87D-3B9FBA75CEFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0C4151E-49F1-4140-A87D-3B9FBA75CEFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0C4151E-49F1-4140-A87D-3B9FBA75CEFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0C4151E-49F1-4140-A87D-3B9FBA75CEFA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
